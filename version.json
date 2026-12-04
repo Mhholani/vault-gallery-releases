@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.6",
-  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-6.apk",
-  "sha256": "a98c2bcb7ba636f7bcc3655831ff9d66326d7cfb679383474e284aa767198b78",
-  "notes": "फोटो अब original quality में: zoom पर पूरा resolution, rotate/crop में quality नहीं घटती"
+  "versionCode": 7,
+  "versionName": "1.0.7",
+  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-7.apk",
+  "sha256": "ba8359a7261dad0f39b397f2a51c786720823f1f5762ce8e5d2b3364dad89f23",
+  "notes": "PDF खोलने पर ऐप बंद होने की समस्या ठीक, ऊपर 'दूसरे ऐप में खोलें' बटन, crash रिपोर्ट"
 }
