@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.4",
-  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-4.apk",
-  "sha256": "16ee714795c417075b3f3ab17ef64ff9fb4abb3772335637b4878cd17435e791",
-  "notes": "नया: My Gallery नाम (बदल सकते हैं), हिंदी/English भाषा, नए fonts, होम स्क्रीन आइकॉन बदलें"
+  "versionCode": 5,
+  "versionName": "1.0.5",
+  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-5.apk",
+  "sha256": "e665326288e02c8235765bd8c06c99261bc4b215cee9c8538943cd44efa72f08",
+  "notes": "सुधार: सभी नए version एक ही स्थायी key से (update install की समस्या ठीक)"
 }
