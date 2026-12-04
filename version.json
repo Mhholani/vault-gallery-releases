@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.8",
-  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-8.apk",
-  "sha256": "3db9eec24b36eec668535a8ce6ff01adadc5d82d12e6bc2d45c71495e8d7db5a",
-  "notes": "PDF Viewer: फोन में कहीं भी PDF/डॉक्यूमेंट पर टैप करने पर 'Open with' में यह ऐप, सीधे खुलेगा"
+  "versionCode": 9,
+  "versionName": "1.0.9",
+  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-9.apk",
+  "sha256": "20ef4fabec258ffa19c2676bd67fcc45cbae520e382fd9c0cc12d1ab48c20b95",
+  "notes": "PDF render log + emulator boot timeout"
 }
