@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.9",
-  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-9.apk",
-  "sha256": "20ef4fabec258ffa19c2676bd67fcc45cbae520e382fd9c0cc12d1ab48c20b95",
-  "notes": "PDF render log + emulator boot timeout"
+  "versionCode": 10,
+  "versionName": "1.0.10",
+  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-10.apk",
+  "sha256": "71aa63c4fabdf70e201a1822fa8a63cd127946c2ec42a939ab20daa9de927722",
+  "notes": "PDF zoom के बाद हर दिशा में drag, double-tap zoom; नया 'फ़ोल्डर' टैब"
 }
