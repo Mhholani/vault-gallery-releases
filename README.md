@@ -1,4 +1,4 @@
-# Vault Gallery – APK डाउनलोड
+# My Gallery – APK डाउनलोड
 
 **नवीनतम APK:** [VaultGallery.apk डाउनलोड करें](https://github.com/Mhholani/vault-gallery-releases/raw/main/VaultGallery.apk)
 
