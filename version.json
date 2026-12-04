@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.7",
-  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-7.apk",
-  "sha256": "ba8359a7261dad0f39b397f2a51c786720823f1f5762ce8e5d2b3364dad89f23",
-  "notes": "PDF खोलने पर ऐप बंद होने की समस्या ठीक, ऊपर 'दूसरे ऐप में खोलें' बटन, crash रिपोर्ट"
+  "versionCode": 8,
+  "versionName": "1.0.8",
+  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-8.apk",
+  "sha256": "3db9eec24b36eec668535a8ce6ff01adadc5d82d12e6bc2d45c71495e8d7db5a",
+  "notes": "PDF Viewer: फोन में कहीं भी PDF/डॉक्यूमेंट पर टैप करने पर 'Open with' में यह ऐप, सीधे खुलेगा"
 }
