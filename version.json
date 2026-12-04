@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.5",
-  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-5.apk",
-  "sha256": "e665326288e02c8235765bd8c06c99261bc4b215cee9c8538943cd44efa72f08",
-  "notes": "सुधार: सभी नए version एक ही स्थायी key से (update install की समस्या ठीक)"
+  "versionCode": 6,
+  "versionName": "1.0.6",
+  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-6.apk",
+  "sha256": "a98c2bcb7ba636f7bcc3655831ff9d66326d7cfb679383474e284aa767198b78",
+  "notes": "फोटो अब original quality में: zoom पर पूरा resolution, rotate/crop में quality नहीं घटती"
 }
