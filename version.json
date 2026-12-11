@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0.11",
-  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-11.apk",
-  "sha256": "4aed59eff51a5f3d2d7cef436e60affed903a8e882c0f578754d7602fb0da16b",
-  "notes": "फोटो स्लाइड (अगली/पिछली), फोटो/वीडियो/डॉक टैब के अंदर फ़ोल्डर preview कार्ड"
+  "versionCode": 12,
+  "versionName": "1.0.12",
+  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-12.apk",
+  "sha256": "6e979cb8ad7a1781999353157146c1eafc944294b600b4f34e44e4d4b0052eab",
+  "notes": "फ़ोल्डर वाली फाइलें सिर्फ़ फ़ोल्डर में, छोटा नया-फ़ोल्डर बटन, bold नाम + सिर्फ़ संख्या"
 }
