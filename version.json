@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.0.14",
-  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-14.apk",
-  "sha256": "a8ad5ba3d94921f1bedee051766111166bdcb2f632305352b6a58a88b9774009",
-  "notes": "कोलाज में zoom/खिसकाना/हटाना + फ्री कोलाज; आगे-पीछे एक पेज (ID कार्ड); प्रिंट"
+  "versionCode": 15,
+  "versionName": "1.0.15",
+  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-15.apk",
+  "sha256": "6a608fd06996d08624349805b0cc923f767fb9e87b8d11e7836f60b2f45453a0",
+  "notes": "OCR log"
 }
