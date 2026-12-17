@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.15",
-  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-15.apk",
-  "sha256": "6a608fd06996d08624349805b0cc923f767fb9e87b8d11e7836f60b2f45453a0",
-  "notes": "OCR log"
+  "versionCode": 16,
+  "versionName": "1.0.16",
+  "apk": "https://raw.githubusercontent.com/Mhholani/vault-gallery-releases/main/VaultGallery-16.apk",
+  "sha256": "f2b154e2967cbedd9487d89b330788cc865e9f7a70350076a7d9bb7d86afa476",
+  "notes": "OCR: पट्टी के बटन दबाने पर चुनाव न हटे"
 }
